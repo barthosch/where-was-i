@@ -1,0 +1,111 @@
+{
+  "typography": {
+    "fontFamily": "Helvetica, Arial, sans-serif",
+    "fontSize": 13,
+    "button": {
+      "textTransform": "none",
+      "fontWeight": 600
+    }
+  },
+  "palette": {
+    "contrastThreshold": 2,
+    "info": {
+      "main": "#e26200"
+    },
+    "page": {
+      "main": "#dedede",
+      "contrastText": "#fff"
+    },
+    "primary": {
+      "main": "#0082c2"
+    },
+    "secondary": {
+      "main": "#dbdc30"
+    },
+    "error": {
+      "main": "#ff6300"
+    },
+    "action": {
+      "main": "#ffffff"
+    },
+    "neutral": {
+      "main": "#00EFD1",
+      "contrastText": "#003C33"
+    },
+    "header": {
+      "main": "#373b3e",
+      "contrastText": "#ffffff"
+    }
+  },
+  "components": {
+    "MuiAppBar": {
+      "defaultProps": {
+        "color": "header"
+      },
+      "styleOverrides": {
+        "root": {
+          "left": 0,
+          "top": 0,
+          "position": "sticky"
+        }
+      }
+    },
+    "MuiContainer": {
+      "defaultProps": {
+        "maxWidth": "xl",
+        "disableGutters": true
+      }
+    },
+    "MuiPaper": {
+      "defaultProps": {}
+    },
+    "MuiButtonGroup": {
+      "defaultProps": {
+        "variant": "text"
+      }
+    },
+    "MuiTextField": {
+      "styleOverrides": {
+        "root": {
+          "width": "100%"
+        }
+      }
+    },
+    "MuiDataGrid": {
+      "styleOverrides": {
+        "root": {
+        },
+        "columnHeaders": {
+          "background": "#f8f8f8"
+        }
+      }
+    },
+    "MuiChip": {
+      "styleOverrides": {
+        "root": {
+          "borderRadius": "0.7em"
+        }
+      }
+    },
+    "MuiCard": {
+      "styleOverrides": {
+        "root": {
+          "backgroundColor": "#f8f8f8",
+          "borderRadius": "10px"
+        }
+      }
+    },
+    "MuiTooltip": {
+      "styleOverrides": {
+        "arrow": {
+          "color": "#ff6300"
+        },
+        "tooltip": {
+          "backgroundColor": "#ff6300",
+          "fontSize": "0.8rem",
+          "boxShadow": "0 5px 10px rgba(0, 0, 0, 0.2)"
+        }
+      }
+    }
+  }
+}
